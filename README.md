@@ -1,32 +1,12 @@
-# QuickNote — Smart Client Notebook
+# QuickNote
 
-A modern, fast, and lightweight note-taking web app built with **React**, **TypeScript**, **Tailwind CSS**, and **Vite**. All notes are stored locally in the browser (`localStorage`) with zero server tracking.
+A fast, client-side notebook built with React and TypeScript. Notes are saved locally in the browser using `localStorage`.
 
-## Features
+## What it does
+- Create notes with `Enter` (`Shift + Enter` for a new line)
+- Pin important notes to the top
+- Mark notes as completed and filter by All / Active / Pinned / Completed
+- Live search, one-click copy, and delete with confirmation
 
-- **Create & Edit Notes:** Instant note creation with live character counter and inline editing.
-- **Categories / Tags:** Organize notes by `Personal`, `Work`, `Ideas`, and `Tasks`, with quick category filtering.
-- **Pin Important Notes:** Pin notes to keep them at the top of your workspace.
-- **Live Search:** Filter notes in real time as you type.
-- **One-Click Copy & Delete:** Copy note content to clipboard, delete individual notes, or clear all notes with a confirmation modal.
-- **Local Persistence:** Automatically saved in `localStorage`.
-
-## Tech Stack
-
-- **React 19** + **TypeScript**
-- **Tailwind CSS v4**
-- **Vite**
-- **Lucide React** icons
-
-## Getting Started
-
-```bash
-npm install
-npm run dev
-```
-
-## Build
-
-```bash
-npm run build
-```
+## Built with
+React, TypeScript, Vite, CSS
